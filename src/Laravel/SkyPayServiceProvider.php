@@ -42,7 +42,7 @@ class SkyPayServiceProvider extends ServiceProvider
     {
         // Fusionner la configuration
         $this->mergeConfigFrom(
-            __DIR__ . '/../../../config/skypay.php',
+            __DIR__ . '/../../config/skypay.php',
             'skypay'
         );
 
