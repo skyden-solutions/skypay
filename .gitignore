@@ -1,0 +1,9 @@
+/vendor/
+/.phpunit.cache
+/.phpstan.cache
+/composer.lock
+/.env
+/.idea
+/.vscode
+/coverage
+/.php-cs-fixer.cache
